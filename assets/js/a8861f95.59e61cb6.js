@@ -1,0 +1,1 @@
+(self.webpackChunkgitddb_site=self.webpackChunkgitddb_site||[]).push([[40217],{4221:function(t){"use strict";t.exports=JSON.parse('{"allTagsPath":"/git-documentdb/blog/tags","slug":"isomorphic-git","name":"isomorphic-git","count":1,"permalink":"/git-documentdb/blog/tags/isomorphic-git"}')}}]);

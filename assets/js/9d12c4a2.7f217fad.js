@@ -1,0 +1,1 @@
+(self.webpackChunkgitddb_site=self.webpackChunkgitddb_site||[]).push([[82750],{20303:function(e){"use strict";e.exports=JSON.parse('{"allTagsPath":"/git-documentdb/blog/tags","slug":"feature","name":"feature","count":1,"permalink":"/git-documentdb/blog/tags/feature"}')}}]);

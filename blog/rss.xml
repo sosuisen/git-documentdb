@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>GitDocumentDB Blog</title>
+        <link>https://sosuisen.github.io/blog</link>
+        <description>GitDocumentDB Blog</description>
+        <lastBuildDate>Sun, 14 Nov 2021 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[How to Use Git as an Offline-First Database?]]></title>
+            <link>https://sosuisen.github.io/git-documentdb/blog/how-to-use-git-as-an-offline-database</link>
+            <guid>how-to-use-git-as-an-offline-database</guid>
+            <pubDate>Sun, 14 Nov 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[Git ecosystem can be an excellent knowledge management platform, but fundamentally it is operated by human decisions.]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Is the Git data model a CRDT?]]></title>
+            <link>https://sosuisen.github.io/git-documentdb/blog/is-git-crdt</link>
+            <guid>is-git-crdt</guid>
+            <pubDate>Tue, 21 Sep 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[Git is an excellent distributed version control system, but there are no examples of using it as a distributed database. Why is that?]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Database-side debounce]]></title>
+            <link>https://sosuisen.github.io/git-documentdb/blog/database-side-debounce</link>
+            <guid>database-side-debounce</guid>
+            <pubDate>Mon, 06 Sep 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[Database-side debounce has been experimentally implemented in GitDocumentDB v0.4.5.]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Powered by Git ecosystem]]></title>
+            <link>https://sosuisen.github.io/git-documentdb/blog/powered-by-git-ecosystem</link>
+            <guid>powered-by-git-ecosystem</guid>
+            <pubDate>Wed, 01 Sep 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[There is a growing Git ecosystem where tools are interconnected around Git's data storage. GitDocumentDB is a Git-based database API developed to make it easier to integrate the Git ecosystem into your apps.]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Collection]]></title>
+            <link>https://sosuisen.github.io/git-documentdb/blog/collection</link>
+            <guid>collection</guid>
+            <pubDate>Wed, 25 Aug 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[GitDocumentDB's collection API is based on the Git directory structure. You can use the Collection class to put, get, delete and search for documents under a specified directory.]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Pros and cons]]></title>
+            <link>https://sosuisen.github.io/git-documentdb/blog/pros-and-cons</link>
+            <guid>pros-and-cons</guid>
+            <pubDate>Sun, 15 Aug 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[GitDocumentDB is compatible with Git. Distributed multi-primary databases and efficient CI/CD are inherited features from Git.]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Integrated NodeGit and isomorphic-git]]></title>
+            <link>https://sosuisen.github.io/git-documentdb/blog/git-engines</link>
+            <guid>git-engines</guid>
+            <pubDate>Sun, 08 Aug 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[Great release!]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Offline capable]]></title>
+            <link>https://sosuisen.github.io/git-documentdb/blog/offline-capable</link>
+            <guid>offline-capable</guid>
+            <pubDate>Mon, 24 May 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[Unplugged Tanuki]]></description>
+        </item>
+        <item>
+            <title><![CDATA[Hello!]]></title>
+            <link>https://sosuisen.github.io/git-documentdb/blog/hello</link>
+            <guid>hello</guid>
+            <pubDate>Tue, 18 May 2021 00:00:00 GMT</pubDate>
+            <description><![CDATA[Welcome to the GitDocumentDB blog.]]></description>
+        </item>
+    </channel>
+</rss>
