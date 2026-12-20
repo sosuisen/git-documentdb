@@ -44,7 +44,7 @@
   "bugs": {
     "url": "https://github.com/sosuisen/git-documentdb/issues"
   },
-  "homepage": "https://gitddb.com/",
+  "homepage": "https://sosuisen.github.io/git-documentdb/",
   "devDependencies": {
     "@microsoft/api-extractor": "^7.16.0",
     "@octokit/types": "^6.12.2",
